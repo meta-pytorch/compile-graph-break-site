@@ -447,6 +447,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB2710](gb/gb2710.html) — Sourceless context manager without mutation support
 - [GB2736](gb/gb2736.html) — builtin isinstance() with custom type check on tensor
 - [GB2806](gb/gb2806.html) — bytearray store to an existing bytearray
+- [GB2815](gb/gb2815.html) — Call to a wrapped bound method
 - [GB2842](gb/gb2842.html) — dynamic value in torch.fx.traceback.annotate
 - [GB2852](gb/gb2852.html) — untraceable user-defined __repr__
 - [GB2861](gb/gb2861.html) — Untraceable C tp_hash
