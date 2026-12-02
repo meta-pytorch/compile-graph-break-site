@@ -8,7 +8,7 @@ title: Graph Break Dashboard
 <div class="metric-container">
     <div class="metric-box">
         <h3>Total Graph Breaks</h3>
-        <p>649</p>
+        <p>648</p>
     </div>
     <div class="metric-box">
         <h3>Graph Breaks with Additional Info</h3>

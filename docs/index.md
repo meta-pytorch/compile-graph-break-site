@@ -520,7 +520,6 @@ Below are all known graph breaks detected by Dynamo.
 - [GB5687](gb/gb5687.html) — min/max with non-constant key
 - [GB5696](gb/gb5696.html) — Comprehension graph break with extra stack values
 - [GB5716](gb/gb5716.html) — Unsupported descriptor source
-- [GB5747](gb/gb5747.html) — functools.partial instance dictionary
 - [GB5748](gb/gb5748.html) — autograd.grad with external GradientEdge
 - [GB5821](gb/gb5821.html) — register_post_accumulate_grad_hook on an intermediate tensor
 - [GB5828](gb/gb5828.html) — repr() on object without a known value
