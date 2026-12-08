@@ -591,6 +591,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB8335](gb/gb8335.html) — Generator reconstruction with mutations
 - [GB8395](gb/gb8395.html) — mapping proxy of class with pending attribute mutation
 - [GB8435](gb/gb8435.html) — missing_mp_subscript_impl
+- [GB8455](gb/gb8455.html) — method-wrapper comparison with undecidable identity
 - [GB8503](gb/gb8503.html) — missing tp_new
 - [GB8504](gb/gb8504.html) — Encountered mutation of an aliased input during higher order op tracing
 - [GB8553](gb/gb8553.html) — Replacing an instance dictionary with pending mutations
