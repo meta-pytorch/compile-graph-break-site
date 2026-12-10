@@ -539,6 +539,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB6270](gb/gb6270.html) — Unhandled tensor method
 - [GB6276](gb/gb6276.html) — Comprehension analysis failed: No END_FOR
 - [GB6297](gb/gb6297.html) — autograd.Function.apply: duplicate tensor input
+- [GB6328](gb/gb6328.html) — numpy.dtype with non-native byte order
 - [GB6404](gb/gb6404.html) — Write to unmodeled getset/member attribute
 - [GB6441](gb/gb6441.html) — unsupported torch.cuda.MemPool attribute
 - [GB6602](gb/gb6602.html) — setattr() on Tensor.data with different shape
