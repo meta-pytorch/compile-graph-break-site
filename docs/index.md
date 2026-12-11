@@ -542,6 +542,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB6328](gb/gb6328.html) — numpy.dtype with non-native byte order
 - [GB6404](gb/gb6404.html) — Write to unmodeled getset/member attribute
 - [GB6441](gb/gb6441.html) — unsupported torch.cuda.MemPool attribute
+- [GB6579](gb/gb6579.html) — OrderedDict move_to_end/popitem with non-constant last
 - [GB6602](gb/gb6602.html) — setattr() on Tensor.data with different shape
 - [GB6604](gb/gb6604.html) — Missing CALL_INTRINSIC_2 handler
 - [GB6622](gb/gb6622.html) — list_richcompare_nonconst
