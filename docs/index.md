@@ -553,6 +553,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB6735](gb/gb6735.html) — torch.library.wrap_triton call with > 1 args
 - [GB6745](gb/gb6745.html) — Missing tp_hash_impl override
 - [GB6815](gb/gb6815.html) — ContextVar mutation not supported
+- [GB6883](gb/gb6883.html) — torch.cuda.use_mem_pool with no_grow
 - [GB6890](gb/gb6890.html) — Missing hash_impl override
 - [GB6956](gb/gb6956.html) — Sourceless _DecoratorContextManager method reconstruction unsupported
 - [GB6999](gb/gb6999.html) — unsupported variable type for __dict__ access
