@@ -604,6 +604,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB8600](gb/gb8600.html) — Class attribute mutation on a torch-owned class
 - [GB8630](gb/gb8630.html) — DELETE_GLOBAL in module with __getattr__
 - [GB8656](gb/gb8656.html) — Opaque object with custom __getattr__ not supported
+- [GB8797](gb/gb8797.html) — Custom op accessed a data pointer with a Tensor subclass input
 - [GB8811](gb/gb8811.html) — OrderedDict storage differs from linked keys
 - [GB8843](gb/gb8843.html) — Opaque object member with method-type USE_REAL returned a reference-type opaque object.
 - [GB8887](gb/gb8887.html) — NamedTupleVariable.__setattr__ bad args
