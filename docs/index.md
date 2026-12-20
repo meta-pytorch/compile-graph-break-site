@@ -559,6 +559,7 @@ Below are all known graph breaks detected by Dynamo.
 - [GB6999](gb/gb6999.html) — unsupported variable type for __dict__ access
 - [GB7000](gb/gb7000.html) — graph break in loop
 - [GB7020](gb/gb7020.html) — COW tensor check during export
+- [GB7051](gb/gb7051.html) — bytearray method on an existing bytearray
 - [GB7054](gb/gb7054.html) — backward() with non-leaf tensor
 - [GB7072](gb/gb7072.html) — flex_gemm: improper args/kwargs
 - [GB7151](gb/gb7151.html) — generator function over a skipped function
